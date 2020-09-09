@@ -1,7 +1,7 @@
 ### Welcome stranger!
 I'm glad you made it so far and read this wiki.
 
-The `vgk-discord-bot` is a second version of the code created by [LilithTheSuccubus](https://github.com/LilithTheSuccubus) in [pap-discordbot](https://github.com/LilithTheSuccubus/pap-discordbot) all changes done under [MIT Licence](https://github.com/LilithTheSuccubus/pap-discordbot/blob/master/LICENSE) published in both project.
+The `vgk-discord-bot` is a second version of the code created by [LilithTheSuccubus](https://github.com/LilithTheSuccubus) in [pap-discordbot](https://github.com/LilithTheSuccubus/pap-discordbot) all changes done under [MIT Licence](https://github.com/LilithTheSuccubus/pap-discordbot/blob/master/LICENSE) published in both projects.
 
 Having said that, let's talk about what you came for! It's common for roleplayers to try their best to personify their characters and have a fun session with friends, allies or enemies. Given that, some of them change their nicknames in game platforms to their prefered war tag, but when you are having multiple sessions in a same server it becames difficult to keep track of your special nickname in a determined channel. And here is where this little bot comes in aid!
 
