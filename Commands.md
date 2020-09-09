@@ -1,6 +1,3 @@
-# Command list  
-
-
 Here's a complete description of commands available in the bot.
 
 ---
