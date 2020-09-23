@@ -25,6 +25,14 @@ Here's a complete description of commands available in the bot.
 ```
 - **Permissions**:  Everyone.
 ----
+### !choose
+- **Description:** Choose one frome a given set of options.
+- **Usage:**
+```
+      !choose option 1|option 2|option3
+```
+- **Permissions**:  Everyone.
+----
 ### !vtm
 - **Description:** Roll specific dices for Vampire The Masquerade (VTM). Returns the total number of successes, the result for each dice (normal & hunger) and the evaluation for a "possible bestial failure", a "full bestial failure" or a "messy critical".  
 - **Usage:**
@@ -62,7 +70,6 @@ Here's a complete description of commands available in the bot.
 ```
 - **Permissions**:  Everyone.
 ---
-
 ### !nickname
 - **Description:** Updates automatically the nicknames when using Discord GUI instead of command line.
 - **Usage:**
@@ -71,3 +78,12 @@ Here's a complete description of commands available in the bot.
     //Triggered automatically when someone changes a nickname in the server.
 ```
 - **Permissions**:  Everyone who can change nicknames in server.
+---
+### !ping
+- **Description:** Your friendly ping-pong command.
+- **Usage:**
+```
+      !ping
+```
+- **Permissions**:  Everyone.
+----
