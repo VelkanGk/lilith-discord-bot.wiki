@@ -20,4 +20,14 @@ Here's a complete description of commands available in the bot.
       .roll 3d6,2d10-4
 ```
 - **Permissions**:  Everyone.
-----
+---
+
+### !vtm
+- **Description:** Roll specific dices for Vampire The Masquerade (VTM). Returns the total number of successes, the result for each dice (normal & hunger) and the evaluation for a "possible bestial failure", a "full bestial failure" or a "messy critical".  
+- **Usage:**
+```
+      !vtm [Dice pool] [hunger]
+      !vtm 6 2
+```
+- **Permissions**:  Everyone.
+---
