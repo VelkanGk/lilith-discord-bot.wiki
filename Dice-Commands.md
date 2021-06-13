@@ -1,4 +1,4 @@
-Here's a complete description of commands available in the bot.
+Here's a complete description of dice commands available in the bot.
 
 ---
 ### .choose
